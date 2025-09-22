@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id"> <!-- Bahasa dokumen Indonesia -->
+<head>
+    <meta charset="UTF-8"> <!-- Encoding karakter agar bisa menampilkan huruf/angka dengan benar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Supaya tampilan responsive di HP/laptop -->
+    <title>Kalkulator Sederhana</title> <!-- Judul yang muncul di tab browser -->
+    <link rel="stylesheet" href="style.css"> <!-- Menghubungkan file CSS untuk desain -->
+</head>
+<body>
+    <!-- Container utama untuk kalkulator -->
+    <div class="calculator-container">
+        
+        <!-- Judul aplikasi -->
+        <h1 class="title">Kalkulator Sederhana</h1> 
+
+        <!-- Bagian input angka -->
+        <div class="input-section">
+            
+            <!-- Input angka pertama -->
+            <div class="input-group">
+                <label for="first-number">Angka Pertama:</label> <!-- Label untuk input -->
+                <input type="number" id="first-number" placeholder="Masukkan angka pertama"> <!-- Input angka pertama -->
+            </div>
+
+            <!-- Input angka kedua -->
+            <div class="input-group">
+                <label for="second-number">Angka Kedua :</label> <!-- Label untuk input -->
+                <input type="number" id="second-number" placeholder="Masukkan angka kedua"> <!-- Input angka kedua -->
+            </div>
+        </div>
+
+        <!-- Bagian tombol operasi -->
+        <div class="operations-section">
+            <!-- Tombol tambah -->
+            <button class="operation-btn" id="add-btn">+</button>
+            <!-- Tombol kurang -->
+            <button class="operation-btn" id="subtract-btn">-</button>
+            <!-- Tombol kali -->
+            <button class="operation-btn" id="multiply-btn">×</button>
+            <!-- Tombol bagi -->
+            <button class="operation-btn" id="divide-btn">÷</button>
+        </div>
+
+        <!-- Bagian untuk menampilkan hasil -->
+        <div class="result-section">
+            <div class="result-display">
+                <div class="result-label">Hasil:</div> <!-- Label hasil -->
+                <div id="result-value"></div> <!-- Tempat menampilkan hasil perhitungan -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Menghubungkan file JavaScript untuk logika perhitungan -->
+    <script src="script.js"></script>
+</body>
+</html>

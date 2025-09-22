@@ -1,0 +1,119 @@
+/* Reset semua elemen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Body halaman */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+
+/* Container utama kalkulator */
+.calculator-container {
+    width: 350px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Judul kalkulator */
+.title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 24px;
+    white-space: nowrap;
+}
+
+/* Input */
+.input-section {
+    margin-bottom: 20px;
+}
+.input-group {
+    margin-bottom: 15px;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Tombol operasi */
+.operations-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.operation-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px; /* Sudut membulat */
+    border: none;
+    background: linear-gradient(135deg, #64B5F6, #1565C0);
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(21, 101, 192, 0.3);
+}
+.operation-btn:hover {
+    background: linear-gradient(135deg, #42A5F5, #0D47A1);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(21, 101, 192, 0.4);
+}
+.operation-btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 4px rgba(21, 101, 192, 0.3);
+}
+
+/* Tampilan hasil */
+.result-section {
+    margin-top: 20px;
+}
+.result-display {
+    min-height: 50px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9f9f9;
+}
+.result-label {
+    color: black;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: center;
+}
+#result-value {
+    text-align: center;
+}
+
+/* Warna hasil */
+#result-value.success {
+    color: #4CAF50; /* Hijau untuk hasil benar */
+    font-weight: bold;
+}
+#result-value.error {
+    color: #F44336; /* Merah untuk kesalahan */
+    font-weight: bold;
+}
